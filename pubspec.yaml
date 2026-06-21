@@ -1,0 +1,35 @@
+name: api_result_kit
+description: >
+  A typed Result/Error handling kit for Flutter apps. Normalizes errors from
+  FastAPI, Express, and generic REST backends into a consistent ApiResult<T>
+  type, with ready-made widgets for consistent UI error handling
+  (snackbar / inline / retry / auth-redirect).
+version: 1.0.0
+homepage: https://github.com/Sarvesh223/api_result_kit.git
+repository: https://github.com/Sarvesh223/api_result_kit.git
+issue_tracker: https://github.com/Sarvesh223/api_result_kit.git/issues
+
+environment:
+  sdk: ^3.11.1
+
+dependencies:
+  dio: ^5.4.0
+  flutter:
+    sdk: flutter
+  flutter_animate: ^4.5.2
+  flutter_svg: ^2.3.0
+
+dev_dependencies:
+  flutter_lints: ^6.0.0
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  # No assets/plugins — pure Dart + Flutter widgets package.
+
+topics:
+  - networking
+  - error-handling
+  - dio
+  - state-management
+  - rest-api

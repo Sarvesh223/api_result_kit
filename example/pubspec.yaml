@@ -1,0 +1,21 @@
+name: api_result_kit_example
+description: Example usage of api_result_kit.
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: ^3.11.1
+
+dependencies:
+  api_result_kit:
+    path: ../
+  dio: ^5.4.0
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true

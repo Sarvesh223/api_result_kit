@@ -1,0 +1,20 @@
+include: package:flutter_lints/flutter.yaml
+
+linter:
+  rules:
+    - prefer_single_quotes
+    - sort_pub_dependencies
+    - always_declare_return_types
+    - avoid_print
+    - cancel_subscriptions
+    - close_sinks
+    - prefer_final_locals
+    - prefer_const_constructors
+    - unawaited_futures
+    - use_super_parameters
+
+analyzer:
+  exclude:
+    - example/**
+  errors:
+    invalid_annotation_target: ignore
